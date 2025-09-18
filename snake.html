@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="snake.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Snake</h1>
+
+    <div class="level-buttons">
+      <button data-speed="5">Easy</button>
+      <button data-speed="10" class="active-level">Medium</button>
+      <button data-speed="15">Hard</button>
+    </div>
+
+    <div class="game-area">
+      <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+      <div class="hud">
+        <div id="score">Score: 0</div>
+        <button id="restartBtn">Restart</button>
+      </div>
+    </div>
+
+    <div class="controls" id="controls">
+      <button data-dir="up">▲</button>
+      <div class="row">
+        <button data-dir="left">◀</button>
+        <button data-dir="down">▼</button>
+        <button data-dir="right">▶</button>
+      </div>
+    </div>
+
+    <p class="hint">Use arrow keys / WASD. Press Space to pause/restart when game over.</p>
+  </div>
+
+  <script src="snake.js"></script>
+</body>
+</html>
